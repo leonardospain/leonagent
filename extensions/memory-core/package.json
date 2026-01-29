@@ -1,0 +1,14 @@
+{
+  "name": "@leonagent/memory-core",
+  "version": "2026.1.24",
+  "type": "module",
+  "description": "LeonAgent core memory search plugin",
+  "leonagent": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "leonagent": ">=2026.1.24"
+  }
+}

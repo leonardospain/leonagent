@@ -1,0 +1,11 @@
+{
+  "name": "@leonagent/imessage",
+  "version": "2026.1.24",
+  "type": "module",
+  "description": "LeonAgent iMessage channel plugin",
+  "leonagent": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

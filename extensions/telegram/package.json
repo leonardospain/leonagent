@@ -1,0 +1,11 @@
+{
+  "name": "@leonagent/telegram",
+  "version": "2026.1.24",
+  "type": "module",
+  "description": "LeonAgent Telegram channel plugin",
+  "leonagent": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
