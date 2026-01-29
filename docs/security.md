@@ -1,3 +1,3 @@
-# security
+Seguridad
 
-TODO
+Lee SECURITY.md en la raíz.

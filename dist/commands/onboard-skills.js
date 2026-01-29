@@ -12,7 +12,7 @@ function summarizeInstallFailure(message) {
 function formatSkillHint(skill) {
     const desc = skill.description?.trim();
     const installLabel = skill.install[0]?.label?.trim();
-    const combined = desc && installLabel ? `${desc} — ${installLabel}` : desc || installLabel;
+    const combined = desc && installLabel ? `${desc} ` : desc || installLabel;
     if (!combined)
         return "install";
     const maxLen = 90;
@@ -117,7 +117,7 @@ export async function setupSkills(cfg, workspaceDir, runtime, prompter) {
             else {
                 const code = result.code == null ? "" : ` (exit ${result.code})`;
                 const detail = summarizeInstallFailure(result.message);
-                spin.stop(`Install failed: ${name}${code}${detail ? ` — ${detail}` : ""}`);
+                spin.stop(`Install failed: ${name}${code}${detail ? ` ` : ""}`);
                 if (result.stderr)
                     runtime.log(result.stderr.trim());
                 else if (result.stdout)

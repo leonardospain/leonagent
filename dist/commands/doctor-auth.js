@@ -33,7 +33,7 @@ function formatAuthIssueHint(issue) {
 function formatAuthIssueLine(issue) {
     const remaining = issue.remainingMs !== undefined ? ` (${formatRemainingShort(issue.remainingMs)})` : "";
     const hint = formatAuthIssueHint(issue);
-    return `- ${issue.profileId}: ${issue.status}${remaining}${hint ? ` — ${hint}` : ""}`;
+    return `- ${issue.profileId}: ${issue.status}${remaining}${hint ? ` ` : ""}`;
 }
 export async function noteAuthProfileHealth(params) {
     const store = ensureAuthProfileStore(undefined, {
@@ -54,7 +54,7 @@ export async function noteAuthProfileHealth(params) {
             const hint = kind.startsWith("disabled:billing")
                 ? "Top up credits (provider billing) or switch provider."
                 : "Wait for cooldown or switch provider.";
-            out.push(`- ${profileId}: ${kind} (${remaining})${hint ? ` — ${hint}` : ""}`);
+            out.push(`- ${profileId}: ${kind} (${remaining})${hint ? ` ` : ""}`);
         }
         return out;
     })();

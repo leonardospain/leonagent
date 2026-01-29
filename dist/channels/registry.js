@@ -149,5 +149,5 @@ export function formatChannelSelectionLine(meta, docsLink) {
         ? docsLink(meta.docsPath)
         : docsLink(meta.docsPath, docsLabel);
     const extras = (meta.selectionExtras ?? []).filter(Boolean).join(" ");
-    return `${meta.label} — ${meta.blurb} ${docsPrefix ? `${docsPrefix} ` : ""}${docs}${extras ? ` ${extras}` : ""}`;
+    return `${meta.label}  ${docsPrefix ? `${docsPrefix} ` : ""}${docs}${extras ? ` ${extras}` : ""}`;
 }

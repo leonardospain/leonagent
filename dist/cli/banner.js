@@ -26,7 +26,7 @@ export function formatCliBannerLine(version, options = {}) {
     const title = "🦀 LeonAgent";
     const prefix = "🦀 ";
     const columns = options.columns ?? process.stdout.columns ?? 120;
-    const plainFullLine = `${title} ${version} (${commitLabel}) — ${tagline}`;
+    const plainFullLine = `${title} ${version} (${commitLabel}) `;
     const fitsOnOneLine = visibleWidth(plainFullLine) <= columns;
     if (rich) {
         if (fitsOnOneLine) {

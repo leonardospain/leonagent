@@ -150,7 +150,7 @@ export function formatUserTime(date, timeZone, format) {
         const timePart = use24Hour
             ? `${map.hour}:${map.minute}`
             : `${map.hour}:${map.minute} ${map.dayPeriod ?? ""}`.trim();
-        return `${map.weekday}, ${map.month} ${dayNum}${suffix}, ${map.year} — ${timePart}`;
+        return `${map.weekday}, ${map.month} ${dayNum}${suffix}, ${map.year} `;
     }
     catch {
         return undefined;
