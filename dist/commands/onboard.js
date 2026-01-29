@@ -14,7 +14,7 @@ export async function onboardCommand(opts, runtime = defaultRuntime) {
     if (normalizedOpts.nonInteractive && normalizedOpts.acceptRisk !== true) {
         runtime.error([
             "Non-interactive onboarding requires explicit risk acknowledgement.",
-            "Read: https://github.com/leonardospain/security",
+            "Read: https://github.com/leonardospain/leonagent/blob/main/docs/security",
             `Re-run with: ${formatCliCommand("leonagent onboard --non-interactive --accept-risk ...")}`,
         ].join("\n"));
         runtime.exit(1);
@@ -30,7 +30,7 @@ export async function onboardCommand(opts, runtime = defaultRuntime) {
         runtime.log([
             "Windows detected.",
             "WSL2 is strongly recommended; native Windows is untested and more problematic.",
-            "Guide: https://github.com/leonardospain/windows",
+            "Guide: https://github.com/leonardospain/leonagent/blob/main/docs/windows",
         ].join("\n"));
     }
     if (normalizedOpts.nonInteractive) {

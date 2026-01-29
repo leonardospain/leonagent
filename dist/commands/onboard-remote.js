@@ -30,7 +30,7 @@ export async function promptRemoteGatewayConfig(cfg, prompter) {
     if (!hasBonjourTool) {
         await prompter.note([
             "Bonjour discovery requires dns-sd (macOS) or avahi-browse (Linux).",
-            "Docs: https://github.com/leonardospain/gateway/discovery",
+            "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/gateway/discovery",
         ].join("\n"), "Discovery");
     }
     if (wantsDiscover) {
@@ -76,7 +76,7 @@ export async function promptRemoteGatewayConfig(cfg, prompter) {
                 await prompter.note([
                     "Start a tunnel before using the CLI:",
                     `ssh -N -L 18789:127.0.0.1:18789 <user>@${host}${selectedBeacon.sshPort ? ` -p ${selectedBeacon.sshPort}` : ""}`,
-                    "Docs: https://github.com/leonardospain/gateway/remote",
+                    "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/gateway/remote",
                 ].join("\n"), "SSH tunnel");
             }
         }

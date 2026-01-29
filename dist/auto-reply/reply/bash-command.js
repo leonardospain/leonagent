@@ -147,7 +147,7 @@ function formatElevatedUnavailableMessage(params) {
 export async function handleBashChatCommand(params) {
     if (params.cfg.commands?.bash !== true) {
         return {
-            text: "⚠️ bash is disabled. Set commands.bash=true to enable. Docs: https://github.com/leonardospain/tools/slash-commands#config",
+            text: "⚠️ bash is disabled. Set commands.bash=true to enable. Docs: https://github.com/leonardospain/leonagent/blob/main/docs/tools/slash-commands#config",
         };
     }
     const agentId = params.agentId ??

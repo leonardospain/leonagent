@@ -263,7 +263,7 @@ export async function agentsAddCommand(opts, runtime = defaultRuntime, params) {
             else {
                 await prompter.note([
                     "Routing unchanged. Add bindings when you're ready.",
-                    "Docs: https://github.com/leonardospain/concepts/multi-agent",
+                    "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/concepts/multi-agent",
                 ].join("\n"), "Routing");
             }
         }

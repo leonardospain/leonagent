@@ -123,7 +123,7 @@ export async function setupSkills(cfg, workspaceDir, runtime, prompter) {
                 else if (result.stdout)
                     runtime.log(result.stdout.trim());
                 runtime.log(`Tip: run \`${formatCliCommand("leonagent doctor")}\` to review skills + requirements.`);
-                runtime.log("Docs: https://github.com/leonardospain/skills");
+                runtime.log("Docs: https://github.com/leonardospain/leonagent/blob/main/docs/skills");
             }
         }
     }

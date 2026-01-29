@@ -7,7 +7,7 @@ import { buildAgentMainSessionKey, normalizeAgentId, normalizeMainKey, parseAgen
 import { formatDocsLink } from "../terminal/links.js";
 import { colorize, isRich, theme } from "../terminal/theme.js";
 import { INTERNAL_MESSAGE_CHANNEL } from "../utils/message-channel.js";
-const SANDBOX_DOCS_URL = "https://github.com/leonardospain/sandbox";
+const SANDBOX_DOCS_URL = "https://github.com/leonardospain/leonagent/blob/main/docs/sandbox";
 function normalizeExplainSessionKey(params) {
     const raw = (params.session ?? "").trim();
     if (!raw) {

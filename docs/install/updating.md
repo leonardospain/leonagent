@@ -16,14 +16,14 @@ detects existing installs, upgrades in place, and runs `leonagent doctor` when
 needed.
 
 ```bash
-curl -fsSL https://github.com/leonardospain/install.sh | bash
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash
 ```
 
 Notes:
 - Add `--no-onboard` if you don’t want the onboarding wizard to run again.
 - For **source installs**, use:
   ```bash
-  curl -fsSL https://github.com/leonardospain/install.sh | bash -s -- --install-method git --no-onboard
+  curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash -s -- --install-method git --no-onboard
   ```
   The installer will `git pull --rebase` **only** if the repo is clean.
 - For **global installs**, the script uses `npm install -g leonagent@latest` under the hood.

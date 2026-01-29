@@ -100,7 +100,7 @@ export async function configureGatewayForOnboarding(opts) {
     }
     let tailscaleResetOnExit = flow === "quickstart" ? quickstartGateway.tailscaleResetOnExit : false;
     if (tailscaleMode !== "off" && flow !== "quickstart") {
-        await prompter.note(["Docs:", "https://github.com/leonardospain/gateway/tailscale", "https://github.com/leonardospain/web"].join("\n"), "Tailscale");
+        await prompter.note(["Docs:", "https://github.com/leonardospain/leonagent/blob/main/docs/gateway/tailscale", "https://github.com/leonardospain/leonagent/blob/main/docs/web"].join("\n"), "Tailscale");
         tailscaleResetOnExit = Boolean(await prompter.confirm({
             message: "Reset Tailscale serve/funnel on exit?",
             initialValue: false,

@@ -12,13 +12,13 @@ Use the installer unless you have a reason not to. It sets up the CLI and runs o
 ## Quick install (recommended)
 
 ```bash
-curl -fsSL https://github.com/leonardospain/install.sh | bash
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash
 ```
 
 Windows (PowerShell):
 
 ```powershell
-iwr -useb https://github.com/leonardospain/install.ps1 | iex
+iwr -useb https://github.com/leonardospain/leonagent/blob/main/docs/install.ps1 | iex
 ```
 
 Next step (if you skipped onboarding):
@@ -40,13 +40,13 @@ leonagent onboard --install-daemon
 Installs `leonagent` globally via npm and runs onboarding.
 
 ```bash
-curl -fsSL https://github.com/leonardospain/install.sh | bash
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash
 ```
 
 Installer flags:
 
 ```bash
-curl -fsSL https://github.com/leonardospain/install.sh | bash -s -- --help
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash -s -- --help
 ```
 
 Details: [Installer internals](/install/installer).
@@ -54,7 +54,7 @@ Details: [Installer internals](/install/installer).
 Non-interactive (skip onboarding):
 
 ```bash
-curl -fsSL https://github.com/leonardospain/install.sh | bash -s -- --no-onboard
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash -s -- --no-onboard
 ```
 
 ### 2) Global install (manual)
@@ -123,10 +123,10 @@ The installer supports two methods:
 
 ```bash
 # Explicit npm
-curl -fsSL https://github.com/leonardospain/install.sh | bash -s -- --install-method npm
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash -s -- --install-method npm
 
 # Install from GitHub (source checkout)
-curl -fsSL https://github.com/leonardospain/install.sh | bash -s -- --install-method git
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash -s -- --install-method git
 ```
 
 Common flags:

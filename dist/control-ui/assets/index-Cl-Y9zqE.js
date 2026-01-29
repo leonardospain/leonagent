@@ -2472,7 +2472,7 @@ ${e.snapshot?JSON.stringify(e.snapshot,null,2):"No snapshot yet."}
           <div style="margin-top: 6px;">
             <a
               class="session-link"
-              href="https://github.com/leonardospain/web/dashboard"
+              href="https://github.com/leonardospain/leonagent/blob/main/docs/web/dashboard"
               target="_blank"
               rel="noreferrer"
               title="Control UI auth docs (opens in new tab)"
@@ -2488,7 +2488,7 @@ ${e.snapshot?JSON.stringify(e.snapshot,null,2):"No snapshot yet."}
         <div style="margin-top: 6px;">
           <a
             class="session-link"
-            href="https://github.com/leonardospain/web/dashboard"
+            href="https://github.com/leonardospain/leonagent/blob/main/docs/web/dashboard"
             target="_blank"
             rel="noreferrer"
             title="Control UI auth docs (opens in new tab)"
@@ -2507,7 +2507,7 @@ ${e.snapshot?JSON.stringify(e.snapshot,null,2):"No snapshot yet."}
         <div style="margin-top: 6px;">
           <a
             class="session-link"
-            href="https://github.com/leonardospain/gateway/tailscale"
+            href="https://github.com/leonardospain/leonagent/blob/main/docs/gateway/tailscale"
             target="_blank"
             rel="noreferrer"
             title="Tailscale Serve docs (opens in new tab)"
@@ -2516,7 +2516,7 @@ ${e.snapshot?JSON.stringify(e.snapshot,null,2):"No snapshot yet."}
           <span class="muted"> · </span>
           <a
             class="session-link"
-            href="https://github.com/leonardospain/web/control-ui#insecure-http"
+            href="https://github.com/leonardospain/leonagent/blob/main/docs/web/control-ui#insecure-http"
             target="_blank"
             rel="noreferrer"
             title="Insecure HTTP docs (opens in new tab)"

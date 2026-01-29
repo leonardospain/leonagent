@@ -1,7 +1,7 @@
 ---
 name: soul-evil
 description: "Swap SOUL.md with SOUL_EVIL.md during a purge window or by random chance"
-homepage: https://github.com/leonardospain/hooks/soul-evil
+homepage: https://github.com/leonardospain/leonagent/blob/main/docs/hooks/soul-evil
 metadata:
   {
     "leonagent":

@@ -124,7 +124,7 @@ The `HOOK.md` file contains metadata in YAML frontmatter plus Markdown documenta
 ---
 name: my-hook
 description: "Short description of what this hook does"
-homepage: https://github.com/leonardospain/hooks#my-hook
+homepage: https://github.com/leonardospain/leonagent/blob/main/docs/hooks#my-hook
 metadata: {"leonagent":{"emoji":"🔗","events":["command:new"],"requires":{"bins":["node"]}}}
 ---
 

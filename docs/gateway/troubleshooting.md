@@ -506,12 +506,12 @@ upgrades in place and rewrites the gateway service to point at the new install.
 
 Switch **to git install**:
 ```bash
-curl -fsSL https://github.com/leonardospain/install.sh | bash -s -- --install-method git --no-onboard
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash -s -- --install-method git --no-onboard
 ```
 
 Switch **to npm global**:
 ```bash
-curl -fsSL https://github.com/leonardospain/install.sh | bash
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash
 ```
 
 Notes:

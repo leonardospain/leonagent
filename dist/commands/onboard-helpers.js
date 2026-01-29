@@ -53,12 +53,12 @@ export function randomToken() {
 }
 export function printWizardHeader(runtime) {
     const header = [
-        "░████░█░░░░░█████░█░░░█░███░░████░░████░░▀█▀",
-        "█░░░░░█░░░░░█░░░█░█░█░█░█░░█░█░░░█░█░░░█░░█░",
-        "█░░░░░█░░░░░█████░█░█░█░█░░█░████░░█░░░█░░█░",
-        "█░░░░░█░░░░░█░░░█░█░█░█░█░░█░█░░█░░█░░░█░░█░",
-        "░████░█████░█░░░█░░█░█░░███░░████░░░███░░░█░",
-        "              🦞 FRESH DAILY 🦞",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "              🦀 UPDATE DAILY 🦀",
     ].join("\n");
     runtime.log(header);
 }
@@ -135,8 +135,8 @@ export function formatControlUiSshHint(params) {
         localUrl,
         authedUrl,
         "Docs:",
-        "https://github.com/leonardospain/gateway/remote",
-        "https://github.com/leonardospain/web/control-ui",
+        "https://github.com/leonardospain/leonagent/blob/main/docs/gateway/remote",
+        "https://github.com/leonardospain/leonagent/blob/main/docs/web/control-ui",
     ]
         .filter(Boolean)
         .join("\n");

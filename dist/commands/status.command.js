@@ -456,8 +456,8 @@ export async function statusCommand(opts, runtime) {
         }
     }
     runtime.log("");
-    runtime.log("FAQ: https://github.com/leonardospain/faq");
-    runtime.log("Troubleshooting: https://github.com/leonardospain/troubleshooting");
+    runtime.log("FAQ: https://github.com/leonardospain/leonagent/blob/main/docs/faq");
+    runtime.log("Troubleshooting: https://github.com/leonardospain/leonagent/blob/main/docs/troubleshooting");
     runtime.log("");
     const updateHint = formatUpdateAvailableHint(update);
     if (updateHint) {

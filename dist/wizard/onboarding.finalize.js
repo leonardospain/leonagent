@@ -152,8 +152,8 @@ export async function finalizeOnboardingWizard(options) {
             runtime.error(formatHealthCheckFailure(err));
             await prompter.note([
                 "Docs:",
-                "https://github.com/leonardospain/gateway/health",
-                "https://github.com/leonardospain/gateway/troubleshooting",
+                "https://github.com/leonardospain/leonagent/blob/main/docs/gateway/health",
+                "https://github.com/leonardospain/leonagent/blob/main/docs/gateway/troubleshooting",
             ].join("\n"), "Health check help");
         }
     }
@@ -199,7 +199,7 @@ export async function finalizeOnboardingWizard(options) {
         tokenParam ? `Web UI (with token): ${authedUrl}` : undefined,
         `Gateway WS: ${links.wsUrl}`,
         gatewayStatusLine,
-        "Docs: https://github.com/leonardospain/web/control-ui",
+        "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/web/control-ui",
     ]
         .filter(Boolean)
         .join("\n"), "Control UI");
@@ -283,8 +283,8 @@ export async function finalizeOnboardingWizard(options) {
     else if (opts.skipUi) {
         await prompter.note("Skipping Control UI/TUI prompts.", "Control UI");
     }
-    await prompter.note(["Back up your agent workspace.", "Docs: https://github.com/leonardospain/concepts/agent-workspace"].join("\n"), "Workspace backup");
-    await prompter.note("Running agents on your computer is risky — harden your setup: https://github.com/leonardospain/security", "Security");
+    await prompter.note(["Back up your agent workspace.", "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/concepts/agent-workspace"].join("\n"), "Workspace backup");
+    await prompter.note("Running agents on your computer is risky — harden your setup: https://github.com/leonardospain/leonagent/blob/main/docs/security", "Security");
     const shouldOpenControlUi = !opts.skipUi &&
         settings.authMode === "token" &&
         Boolean(settings.gatewayToken) &&
@@ -328,7 +328,7 @@ export async function finalizeOnboardingWizard(options) {
             webSearchKey
                 ? "API key: stored in config (tools.web.search.apiKey)."
                 : "API key: provided via BRAVE_API_KEY env var (Gateway environment).",
-            "Docs: https://github.com/leonardospain/tools/web",
+            "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/tools/web",
         ].join("\n")
         : [
             "If you want your agent to be able to search the web, you’ll need an API key.",
@@ -340,9 +340,9 @@ export async function finalizeOnboardingWizard(options) {
             "- Enable web_search and paste your Brave Search API key",
             "",
             "Alternative: set BRAVE_API_KEY in the Gateway environment (no config changes).",
-            "Docs: https://github.com/leonardospain/tools/web",
+            "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/tools/web",
         ].join("\n"), "Web search (optional)");
-    await prompter.note('What now: https://github.com/leonardospain/showcase ("What People Are Building").', "What now");
+    await prompter.note('What now: https://github.com/leonardospain/leonagent/blob/main/docs/showcase ("What People Are Building").', "What now");
     await prompter.outro(controlUiOpened
         ? "Onboarding complete. Dashboard opened with your token; keep that tab to control LeonAgent."
         : seededInBackground

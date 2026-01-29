@@ -1,7 +1,7 @@
 ---
 name: boot-md
 description: "Run BOOT.md on gateway startup"
-homepage: https://github.com/leonardospain/hooks#boot-md
+homepage: https://github.com/leonardospain/leonagent/blob/main/docs/hooks#boot-md
 metadata:
   {
     "leonagent":

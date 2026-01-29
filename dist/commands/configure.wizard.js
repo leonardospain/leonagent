@@ -57,7 +57,7 @@ async function promptWebToolsConfig(nextConfig, runtime) {
     note([
         "Web search lets your agent look things up online using the `web_search` tool.",
         "It requires a Brave Search API key (you can store it in the config or set BRAVE_API_KEY in the Gateway environment).",
-        "Docs: https://github.com/leonardospain/tools/web",
+        "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/tools/web",
     ].join("\n"), "Web search");
     const enableSearch = guardCancel(await confirm({
         message: "Enable web_search (Brave Search)?",
@@ -82,7 +82,7 @@ async function promptWebToolsConfig(nextConfig, runtime) {
             note([
                 "No key stored yet, so web_search will stay unavailable.",
                 "Store a key here or set BRAVE_API_KEY in the Gateway environment.",
-                "Docs: https://github.com/leonardospain/tools/web",
+                "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/tools/web",
             ].join("\n"), "Web search");
         }
     }
@@ -120,7 +120,7 @@ export async function runConfigureWizard(opts, runtime = defaultRuntime) {
                 note([
                     ...snapshot.issues.map((iss) => `- ${iss.path}: ${iss.message}`),
                     "",
-                    "Docs: https://github.com/leonardospain/gateway/configuration",
+                    "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/gateway/configuration",
                 ].join("\n"), "Config issues");
             }
             if (!snapshot.valid) {
@@ -292,8 +292,8 @@ export async function runConfigureWizard(opts, runtime = defaultRuntime) {
                     runtime.error(formatHealthCheckFailure(err));
                     note([
                         "Docs:",
-                        "https://github.com/leonardospain/gateway/health",
-                        "https://github.com/leonardospain/gateway/troubleshooting",
+                        "https://github.com/leonardospain/leonagent/blob/main/docs/gateway/health",
+                        "https://github.com/leonardospain/leonagent/blob/main/docs/gateway/troubleshooting",
                     ].join("\n"), "Health check help");
                 }
             }
@@ -401,8 +401,8 @@ export async function runConfigureWizard(opts, runtime = defaultRuntime) {
                         runtime.error(formatHealthCheckFailure(err));
                         note([
                             "Docs:",
-                            "https://github.com/leonardospain/gateway/health",
-                            "https://github.com/leonardospain/gateway/troubleshooting",
+                            "https://github.com/leonardospain/leonagent/blob/main/docs/gateway/health",
+                            "https://github.com/leonardospain/leonagent/blob/main/docs/gateway/troubleshooting",
                         ].join("\n"), "Health check help");
                     }
                 }
@@ -452,7 +452,7 @@ export async function runConfigureWizard(opts, runtime = defaultRuntime) {
             `Web UI: ${links.httpUrl}`,
             `Gateway WS: ${links.wsUrl}`,
             gatewayStatusLine,
-            "Docs: https://github.com/leonardospain/web/control-ui",
+            "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/web/control-ui",
         ].join("\n"), "Control UI");
         outro("Configure complete.");
     }

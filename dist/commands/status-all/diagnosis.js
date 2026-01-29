@@ -151,6 +151,6 @@ export async function appendStatusAllDiagnosis(params) {
     }
     lines.push("");
     lines.push(muted("Pasteable debug report. Auth tokens redacted."));
-    lines.push("Troubleshooting: https://github.com/leonardospain/troubleshooting");
+    lines.push("Troubleshooting: https://github.com/leonardospain/leonagent/blob/main/docs/troubleshooting");
     lines.push("");
 }

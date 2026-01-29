@@ -1,7 +1,7 @@
 ---
 name: session-memory
 description: "Save session context to memory when /new command is issued"
-homepage: https://github.com/leonardospain/hooks#session-memory
+homepage: https://github.com/leonardospain/leonagent/blob/main/docs/hooks#session-memory
 metadata:
   {
     "leonagent":

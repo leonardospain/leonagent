@@ -50,7 +50,7 @@ Windows: use **WSL2** (Ubuntu recommended). WSL2 is strongly recommended; native
 ## 1) Install the CLI (recommended)
 
 ```bash
-curl -fsSL https://github.com/leonardospain/install.sh | bash
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash
 ```
 
 Installer options (install method, non-interactive, from GitHub): [Install](/install).
@@ -58,7 +58,7 @@ Installer options (install method, non-interactive, from GitHub): [Install](/ins
 Windows (PowerShell):
 
 ```powershell
-iwr -useb https://github.com/leonardospain/install.ps1 | iex
+iwr -useb https://github.com/leonardospain/leonagent/blob/main/docs/install.ps1 | iex
 ```
 
 Alternative (global install):

@@ -237,5 +237,5 @@ export function printDaemonStatus(status, opts) {
         spacer();
     }
     defaultRuntime.log(`${label("Troubles:")} run ${formatCliCommand("leonagent status")}`);
-    defaultRuntime.log(`${label("Troubleshooting:")} https://github.com/leonardospain/troubleshooting`);
+    defaultRuntime.log(`${label("Troubleshooting:")} https://github.com/leonardospain/leonagent/blob/main/docs/troubleshooting`);
 }

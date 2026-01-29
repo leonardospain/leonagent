@@ -3,7 +3,7 @@ import { runCommandWithTimeout } from "../process/exec.js";
 import { formatDocsLink } from "../terminal/links.js";
 import { isRich, theme } from "../terminal/theme.js";
 import { formatCliCommand } from "../cli/command-format.js";
-const SEARCH_TOOL = "https://github.com/leonardospain/mcp.SearchLeonAgent";
+const SEARCH_TOOL = "https://github.com/leonardospain/leonagent/blob/main/docs/mcp.SearchLeonAgent";
 const SEARCH_TIMEOUT_MS = 30_000;
 const DEFAULT_SNIPPET_MAX = 220;
 function resolveNodeRunner() {

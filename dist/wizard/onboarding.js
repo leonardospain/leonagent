@@ -20,12 +20,12 @@ async function requireRiskAcknowledgement(params) {
     if (params.opts.acceptRisk === true)
         return;
     await params.prompter.note([
-        "Please read: https://github.com/leonardospain/security",
+        "Please read: https://github.com/leonardospain/leonagent/blob/main/docs/security",
         "",
         "LeonAgent agents can run commands, read/write files, and act through any tools you enable. They can only send messages on channels you configure (for example, an account you log in on this machine, or a bot account like Slack/Discord).",
         "",
         "If you’re new to this, start with the sandbox and least privilege. It helps limit what an agent can do if it’s tricked or makes a mistake.",
-        "Learn more: https://github.com/leonardospain/sandboxing",
+        "Learn more: https://github.com/leonardospain/leonagent/blob/main/docs/sandboxing",
     ].join("\n"), "Security");
     const ok = await params.prompter.confirm({
         message: "I understand this is powerful and inherently risky. Continue?",
@@ -47,7 +47,7 @@ export async function runOnboardingWizard(opts, runtime = defaultRuntime, prompt
             await prompter.note([
                 ...snapshot.issues.map((iss) => `- ${iss.path}: ${iss.message}`),
                 "",
-                "Docs: https://github.com/leonardospain/gateway/configuration",
+                "Docs: https://github.com/leonardospain/leonagent/blob/main/docs/gateway/configuration",
             ].join("\n"), "Config issues");
         }
         await prompter.outro(`Config invalid. Run \`${formatCliCommand("leonagent doctor")}\` to repair it, then re-run onboarding.`);

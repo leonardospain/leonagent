@@ -116,7 +116,7 @@ ${theme.muted("Docs:")} ${formatDocsLink("/cli/agent", "github.com/leonardospain
         .addHelpText("after", () => `
 ${theme.heading("Examples:")}
 ${formatHelpExamples([
-        ['leonagent agents set-identity --agent main --name "Clawd" --emoji "🦞"', "Set name + emoji."],
+        ['leonagent agents set-identity --agent main --name "Clawd" --emoji "🦀"', "Set name + emoji."],
         ["leonagent agents set-identity --agent main --avatar avatars/leond.png", "Set avatar path."],
         ["leonagent agents set-identity --workspace ~/leond --from-identity", "Load from IDENTITY.md."],
         [

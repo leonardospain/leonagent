@@ -85,7 +85,7 @@ Details:
   Source: leonagent-bundled
   Path: /path/to/leonagent/hooks/bundled/session-memory/HOOK.md
   Handler: /path/to/leonagent/hooks/bundled/session-memory/handler.ts
-  Homepage: https://github.com/leonardospain/hooks#session-memory
+  Homepage: https://github.com/leonardospain/leonagent/blob/main/docs/hooks#session-memory
   Events: command:new
 
 Requirements:

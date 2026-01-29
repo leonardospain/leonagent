@@ -107,7 +107,7 @@ export async function promptGatewayConfig(cfg, runtime) {
     }
     let tailscaleResetOnExit = false;
     if (tailscaleMode !== "off") {
-        note(["Docs:", "https://github.com/leonardospain/gateway/tailscale", "https://github.com/leonardospain/web"].join("\n"), "Tailscale");
+        note(["Docs:", "https://github.com/leonardospain/leonagent/blob/main/docs/gateway/tailscale", "https://github.com/leonardospain/leonagent/blob/main/docs/web"].join("\n"), "Tailscale");
         tailscaleResetOnExit = Boolean(guardCancel(await confirm({
             message: "Reset Tailscale serve/funnel on exit?",
             initialValue: false,

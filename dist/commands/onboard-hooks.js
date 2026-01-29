@@ -6,7 +6,7 @@ export async function setupInternalHooks(cfg, runtime, prompter) {
         "Hooks let you automate actions when agent commands are issued.",
         "Example: Save session context to memory when you issue /new.",
         "",
-        "Learn more: https://github.com/leonardospain/hooks",
+        "Learn more: https://github.com/leonardospain/leonagent/blob/main/docs/hooks",
     ].join("\n"), "Hooks");
     // Discover available hooks using the hook discovery system
     const workspaceDir = resolveAgentWorkspaceDir(cfg, resolveDefaultAgentId(cfg));

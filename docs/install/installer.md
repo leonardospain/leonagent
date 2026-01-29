@@ -10,20 +10,20 @@ read_when:
 
 LeonAgent ships two installer scripts (served from `github.com/leonardospain`):
 
-- `https://github.com/leonardospain/install.sh` — “recommended” installer (global npm install by default; can also install from a GitHub checkout)
-- `https://github.com/leonardospain/install-cli.sh` — non-root-friendly CLI installer (installs into a prefix with its own Node)
- - `https://github.com/leonardospain/install.ps1` — Windows PowerShell installer (npm by default; optional git install)
+- `https://github.com/leonardospain/leonagent/blob/main/docs/install.sh` — “recommended” installer (global npm install by default; can also install from a GitHub checkout)
+- `https://github.com/leonardospain/leonagent/blob/main/docs/install-cli.sh` — non-root-friendly CLI installer (installs into a prefix with its own Node)
+ - `https://github.com/leonardospain/leonagent/blob/main/docs/install.ps1` — Windows PowerShell installer (npm by default; optional git install)
 
 To see the current flags/behavior, run:
 
 ```bash
-curl -fsSL https://github.com/leonardospain/install.sh | bash -s -- --help
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash -s -- --help
 ```
 
 Windows (PowerShell) help:
 
 ```powershell
-& ([scriptblock]::Create((iwr -useb https://github.com/leonardospain/install.ps1))) -?
+& ([scriptblock]::Create((iwr -useb https://github.com/leonardospain/leonagent/blob/main/docs/install.ps1))) -?
 ```
 
 If the installer completes but `leonagent` is not found in a new terminal, it’s usually a Node/npm PATH issue. See: [Install](/install#nodejs--npm-path-sanity).
@@ -45,7 +45,7 @@ What it does (high level):
 If you *want* `sharp` to link against a globally-installed libvips (or you’re debugging), set:
 
 ```bash
-SHARP_IGNORE_GLOBAL_LIBVIPS=0 curl -fsSL https://github.com/leonardospain/install.sh | bash
+SHARP_IGNORE_GLOBAL_LIBVIPS=0 curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install.sh | bash
 ```
 
 ### Discoverability / “git install” prompt
@@ -78,7 +78,7 @@ This script installs `leonagent` into a prefix (default: `~/.leonagent`) and als
 Help:
 
 ```bash
-curl -fsSL https://github.com/leonardospain/install-cli.sh | bash -s -- --help
+curl -fsSL https://github.com/leonardospain/leonagent/blob/main/docs/install-cli.sh | bash -s -- --help
 ```
 
 ## install.ps1 (Windows PowerShell)
@@ -94,15 +94,15 @@ What it does (high level):
 Examples:
 
 ```powershell
-iwr -useb https://github.com/leonardospain/install.ps1 | iex
+iwr -useb https://github.com/leonardospain/leonagent/blob/main/docs/install.ps1 | iex
 ```
 
 ```powershell
-iwr -useb https://github.com/leonardospain/install.ps1 | iex -InstallMethod git
+iwr -useb https://github.com/leonardospain/leonagent/blob/main/docs/install.ps1 | iex -InstallMethod git
 ```
 
 ```powershell
-iwr -useb https://github.com/leonardospain/install.ps1 | iex -InstallMethod git -GitDir "C:\\leonagent"
+iwr -useb https://github.com/leonardospain/leonagent/blob/main/docs/install.ps1 | iex -InstallMethod git -GitDir "C:\\leonagent"
 ```
 
 Environment variables:

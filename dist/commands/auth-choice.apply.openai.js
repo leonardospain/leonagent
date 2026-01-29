@@ -110,7 +110,7 @@ export async function applyAuthChoiceOpenAI(params) {
         catch (err) {
             spin.stop("OpenAI OAuth failed");
             params.runtime.error(String(err));
-            await params.prompter.note("Trouble with OAuth? See https://github.com/leonardospain/start/faq", "OAuth help");
+            await params.prompter.note("Trouble with OAuth? See https://github.com/leonardospain/leonagent/blob/main/docs/start/faq", "OAuth help");
         }
         return { config: nextConfig, agentModelOverride };
     }

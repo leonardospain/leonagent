@@ -1,7 +1,7 @@
 ---
 name: command-logger
 description: "Log all command events to a centralized audit file"
-homepage: https://github.com/leonardospain/hooks#command-logger
+homepage: https://github.com/leonardospain/leonagent/blob/main/docs/hooks#command-logger
 metadata:
   {
     "leonagent":

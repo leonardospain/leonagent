@@ -8,8 +8,8 @@ Providers:
 - **Plivo** (Voice API + XML transfer + GetInput speech)
 - **Mock** (dev/no network)
 
-Docs: `https://github.com/leonardospain/plugins/voice-call`
-Plugin system: `https://github.com/leonardospain/plugin`
+Docs: `https://github.com/leonardospain/leonagent/blob/main/docs/plugins/voice-call`
+Plugin system: `https://github.com/leonardospain/leonagent/blob/main/docs/plugin`
 
 ## Install (local dev)
 
